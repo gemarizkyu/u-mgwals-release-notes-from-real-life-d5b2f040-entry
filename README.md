@@ -1,8 +1,8 @@
 # Release Notes From Real Life
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/release/python-3130/)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-purple.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![make.fun bounty](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/gemarizkyu/u-mgwals-release-notes-from-real-life-d5b2f040-entry/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/gemarizkyu/u-mgwals-release-notes-from-real-life-d5b2f040-entry/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
 
 One brutally honest changelog line, 160 characters at most, for an
 everyday habit — written for the
@@ -16,6 +16,13 @@ bounty on [make.fun](https://make.fun).
 108 characters. A flat, factual release note about the habit of
 postponing a diet to "next Monday", with the punchline last: after 37
 weeks, Monday itself has asked not to be contacted again.
+
+## Why this angle
+
+Real release notes apologise for bugs; this one apologises for a habit.
+The version number makes it feel shipped, the 37-week streak makes it
+relatable, and the final clause flips the blame from the dieter to the
+day of the week itself.
 
 ## Run
 
@@ -38,3 +45,5 @@ python3 -c "t = open('/output/entry.txt', encoding='utf-8').read(); print(len(t)
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
